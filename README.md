@@ -451,5 +451,11 @@ This project demonstrates a hybrid AI architecture combining deterministic data 
 <img width="1850" height="1053" alt="image" src="https://github.com/user-attachments/assets/9f05cf47-0e95-44aa-afad-fdf2cd9cba73" />
 <img width="1850" height="1053" alt="image" src="https://github.com/user-attachments/assets/726de8a2-e8ff-48e9-a521-ab03f85af95c" />
 
+## upload
+<img width="1850" height="1053" alt="image" src="https://github.com/user-attachments/assets/d95e3fe9-5bb5-4768-9bea-015d1bc08606" />
+
+## dataframe output
+<img width="1850" height="1053" alt="image" src="https://github.com/user-attachments/assets/ebbd2eff-7f87-44ce-b138-a7907ad1b882" />
+
 
 ---
