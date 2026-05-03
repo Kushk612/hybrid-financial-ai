@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Data
+data/
+storage/
+
+# OS
+.DS_Store

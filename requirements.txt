@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+pandas
+numpy
+
+pypdf
+pdfplumber
+
+sentence-transformers
+faiss-cpu
+
+ollama
